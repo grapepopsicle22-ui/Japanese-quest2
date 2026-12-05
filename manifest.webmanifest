@@ -1,0 +1,9 @@
+{
+  "name": "日本語クエスト — Japanese Quest",
+  "short_name": "Japanese Quest",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d1427",
+  "theme_color": "#10172b",
+  "description": "Learn Japanese through an anime-inspired RPG."
+}
